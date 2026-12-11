@@ -30,7 +30,8 @@ Bestimmen Sie bitte die Größe Berlins anno 1833 innerhalb der eingezeichneten 
 #### Ergebnis
 <img width="861" height="756" alt="image" src="https://github.com/user-attachments/assets/82d54218-98e3-4b21-bd1a-fe2a06fab2de" />
 
-<img width="821" height="161" alt="image" src="https://github.com/user-attachments/assets/a155ad59-7b22-4851-9e79-3ce651e54452" />
+<img width="744" height="175" alt="image" src="https://github.com/user-attachments/assets/64186b27-4543-4f56-9e8d-8dc47798eb18" />
+
 
 
 
