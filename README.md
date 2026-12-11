@@ -70,6 +70,8 @@ Geben Sie für jedes Kriterium an, welcher frei verfügbarer Datensatz für die 
 
 (6) Der Investor ist ein wenig abergläubig und schließt Baufelder in PLZ-Bereichen, deren Quersumme 13 ergibt, aus.
 
+<img width="908" height="694" alt="image" src="https://github.com/user-attachments/assets/18f7c209-b65f-4b92-9588-bedf83acdac3" />
+
 ##### Datenquellen
 (1) Geoportal Berlin, "ALKIS Berlin Bezirke"
 
@@ -82,8 +84,6 @@ Geben Sie für jedes Kriterium an, welcher frei verfügbarer Datensatz für die 
 (5) Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen und Geoportal Berlin, "Monitoring Soziale Stadtentwicklung (MSS) 2025"
 
 (6) Geoportal Berlin, "Postleitzahlen" // Quersumme über Feldrechner errechnet
-
-<img width="908" height="694" alt="image" src="https://github.com/user-attachments/assets/18f7c209-b65f-4b92-9588-bedf83acdac3" />
 
 #### Reflexion
 
