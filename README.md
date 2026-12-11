@@ -43,7 +43,7 @@ Erstellen Sie ein zumindest 6-teiliges "Datenbankschema" für die Objektkategori
 
 #### Ergebnis
 <img width="1257" height="950" alt="image" src="https://github.com/user-attachments/assets/57e414cf-6b7e-4458-a5ba-7c6cf9ecaf73" />
-<img width="958" height="236" alt="image" src="https://github.com/user-attachments/assets/1d5bf405-d196-4e08-aaad-792cd40225df" />
+<img width="743" height="182" alt="image" src="https://github.com/user-attachments/assets/f1a2157f-d0c3-466d-bd15-edbfe50029c5" />
 
 
 #### Reflexion
