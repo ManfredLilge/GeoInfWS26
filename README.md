@@ -41,6 +41,22 @@ Bestimmen Sie bitte die Größe Berlins anno 1833 innerhalb der eingezeichneten 
 Erstellen Sie ein zumindest 6-teiliges "Datenbankschema" für die Objektkategorie "Kirche". Digitalisieren Sie mind 5 Kirchen entsprechend diesem Schema als Punktgeometrien und geben Sie das dabei erzeugt Shapefile wieder in einer .zip-Datei ab. 
 
 #### Ergebnis
+<img width="1257" height="950" alt="image" src="https://github.com/user-attachments/assets/57e414cf-6b7e-4458-a5ba-7c6cf9ecaf73" />
+<img width="958" height="236" alt="image" src="https://github.com/user-attachments/assets/1d5bf405-d196-4e08-aaad-792cd40225df" />
+
+
+#### Reflexion
+
+## Projekt C (Geländedaten & Standortanalyse)
+### EP. 03 | UE 5 | Standortanalyse
+#### Arbeitsaufgabe
+Entwickeln Sie auf Grundlage frei verfügbarer Geodaten eine Fragestellung für eine Standortanalyse innerhalb Berlins, und entwickeln Sie zumindest 5 Standortkriterien. 
+Geben Sie für jedes Kriterium an, welcher frei verfügbarer Datensatz für die Berechnung verwendet werden kann (Name der Quelle und des Datensatzes).
+
+
+#### Ergebnis
+<img width="908" height="694" alt="image" src="https://github.com/user-attachments/assets/18f7c209-b65f-4b92-9588-bedf83acdac3" />
+
 ##### Aufgabenstellung
 (1) Ein Investor sucht ein potenzielles Baugrundstück von min 2ha Größe in Berlin zur Errichtung mehrerer Doppelhäuser.
 
@@ -68,18 +84,6 @@ Erstellen Sie ein zumindest 6-teiliges "Datenbankschema" für die Objektkategori
 (5) Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen und Geoportal Berlin, "Monitoring Soziale Stadtentwicklung (MSS) 2025"
 
 (6) Geoportal Berlin, "Postleitzahlen" // Quersumme über Feldrechner errechnet
-
-#### Reflexion
-
-## Projekt C (Geländedaten & Standortanalyse)
-### EP. 03 | UE 5 | Standortanalyse
-#### Arbeitsaufgabe
-Entwickeln Sie auf Grundlage frei verfügbarer Geodaten eine Fragestellung für eine Standortanalyse innerhalb Berlins, und entwickeln Sie zumindest 5 Standortkriterien. 
-Geben Sie für jedes Kriterium an, welcher frei verfügbarer Datensatz für die Berechnung verwendet werden kann (Name der Quelle und des Datensatzes).
-
-
-
-#### Ergebnis
 #### Reflexion
 
 ### EP. 04 | UE 6 | Standortanalyse & DGM
