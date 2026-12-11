@@ -5,10 +5,13 @@ Ergebnisse und Reflexion der Methoden
 
 ### EP. 01 | UE 1 | Einführung in QGIS
 #### Arbeitsaufgabe
-Reproduktion der ...
+Reproduktion der Karte zum Monitoring der Sozialen Stadtentwicklung in den Berliner LORs. Einführung in die Basisfunktionen von QGIS.
+
 #### Ergebnis
 <img width="3496" height="2480" alt="Übung1" src="https://github.com/user-attachments/assets/a24d8dd4-6bc6-4f31-8fe4-8b03e51b00bb" />
+
 #### Reflexion
+
 
 ### EP. 01 | UE 2 | Datenklassifikation
 #### Arbeitsaufgabe
