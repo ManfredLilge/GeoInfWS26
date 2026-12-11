@@ -43,10 +43,9 @@ Erstellen Sie ein zumindest 6-teiliges "Datenbankschema" für die Objektkategori
 ### EP. 03 | UE 5 | Standortanalyse
 #### Arbeitsaufgabe
 Entwickeln Sie auf Grundlage frei verfügbarer Geodaten eine Fragestellung für eine Standortanalyse innerhalb Berlins, und entwickeln Sie zumindest 5 Standortkriterien. 
-Geben Sie für jedes Kriterium an, welcher frei verfügbarer Datensatz für die Berechnung verwendet werden kann (Name der Quelle und des Datensatzes).
+Geben Sie für jedes Kriterium an, welcher frei verfügbarer Datensatz für die Berechnung verwendet werden kann (Name der Quelle und des Datensatzes):
 
-Aufgabenstellung
-----------------
+##### Aufgabenstellung
 (1) Ein Investor sucht ein potenzielles Baugrundstück von min 2ha Größe in Berlin zur Errichtung mehrerer Doppelhäuser.
 
 (2) Grundsätzlich bieten sich diese Flächentypen an:
@@ -62,8 +61,7 @@ Aufgabenstellung
 (6) Der Investor ist ein wenig abergläubig und schließt Baufelder in PLZ-Bereichen, deren Quersumme 13 ergibt, aus.
 
 
-Datenquellen
-------------
+##### Datenquellen
 (1) Geoportal Berlin, "ALKIS Berlin Bezirke"
 
 (2) Corine Landcover, Code_18 = 112, 211, 231
