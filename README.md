@@ -53,7 +53,7 @@ Geben Sie für jedes Kriterium an, welcher frei verfügbarer Datensatz für die 
 Ergänzen Sie bitte die von Ihnen in Arbeitsaufgabe 5 entwickelte Standortanalyse um das Kriterium der Hangneigung und erstellen Sie eine entsprechend aktualisierte Karte zum Ergebnis.
 
 #### Ergebnis
-<img width="642" height="455" alt="image" src="https://github.com/user-attachments/assets/4887880e-1b27-45ae-8ff2-2e4cd1cc02f6" />
+<img width="3499" height="2480" alt="image" src="https://github.com/user-attachments/assets/4887880e-1b27-45ae-8ff2-2e4cd1cc02f6" />
 
 
 #### Reflexion
