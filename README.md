@@ -15,7 +15,7 @@ Reproduktion der Karte zum Monitoring der Sozialen Stadtentwicklung in den Berli
 
 ### EP. 01 | UE 2 | Datenklassifikation
 #### Arbeitsaufgabe
-"Reproduzieren" Sie bitte anhand der Daten und entsprechend der unten angeführten Videotutorials die gegebene Karte. Ergänzen Sie außerdem jeweils einen graphischen und einen numerischen Maßstab. Verwenden Sie eine andere Farbrampe.
+"Reproduzieren" Sie bitte anhand der Daten und entsprechend der  Videotutorials die vorgegebene Karte. Ergänzen Sie außerdem jeweils einen graphischen und einen numerischen Maßstab. Verwenden Sie eine andere Farbrampe.
 
 #### Ergebnis
 <img width="3507" height="2480" alt="Uebung02" src="https://github.com/user-attachments/assets/fe0cfe62-d028-422c-9b36-50d79eb80085" />
@@ -33,24 +33,15 @@ Bestimmen Sie bitte die Größe Berlins anno 1833 innerhalb der eingezeichneten 
 
 ### EP. 02 | UE 4 | Georeferenzieren & Digitalisieren
 #### Arbeitsaufgabe
-Erstellen Sie ein zumindest 6-teiliges "Datenbankschema" für die Objektkategorie "Kirche". Digitalisieren Sie mind 5 Kirchen entsprechend diesem Schema als Punktgeometrien und geben Sie das dabei erzeugt Shapefile wieder in einer .zip-Datei ab. Eine hochaufgelöste Version des originalen Stadtplans findet sich hier.
+Erstellen Sie ein zumindest 6-teiliges "Datenbankschema" für die Objektkategorie "Kirche". Digitalisieren Sie mind 5 Kirchen entsprechend diesem Schema als Punktgeometrien und geben Sie das dabei erzeugt Shapefile wieder in einer .zip-Datei ab. 
 
 #### Ergebnis
-
-#### Reflexion
-
-## Projekt C (Geländedaten & Standortanalyse)
-### EP. 03 | UE 5 | Standortanalyse
-#### Arbeitsaufgabe
-Entwickeln Sie auf Grundlage frei verfügbarer Geodaten eine Fragestellung für eine Standortanalyse innerhalb Berlins, und entwickeln Sie zumindest 5 Standortkriterien. 
-Geben Sie für jedes Kriterium an, welcher frei verfügbarer Datensatz für die Berechnung verwendet werden kann (Name der Quelle und des Datensatzes):
-
 ##### Aufgabenstellung
 (1) Ein Investor sucht ein potenzielles Baugrundstück von min 2ha Größe in Berlin zur Errichtung mehrerer Doppelhäuser.
 
 (2) Grundsätzlich bieten sich diese Flächentypen an:
-	- nicht durchgängig städtische Prägung (Hoffnung auf Baulücken)
-	- nicht bewässertes Ackerland & Wiesen und Weiden (unbebautes Land)
+- nicht durchgängig städtische Prägung (Hoffnung auf Baulücken)
+- nicht bewässertes Ackerland & Wiesen und Weiden (unbebautes Land)
 
 (3) Um Verkehrslärm zu vermeiden soll der Abstand zu Bundesfernstraßen (Autobahnen und Bundestraßen) mindestens 500m betragen. Bahnlärm wird nicht als störend empfunden und kein Abstand eingehalten.
 
@@ -59,7 +50,6 @@ Geben Sie für jedes Kriterium an, welcher frei verfügbarer Datensatz für die 
 (5) Um Gentrifizierungs-Konflikte zu vermeiden und den eher hohen Kaufpreis zu rechtfertigen soll der Sozialstatusindex mittel oder hoch sein.
 
 (6) Der Investor ist ein wenig abergläubig und schließt Baufelder in PLZ-Bereichen, deren Quersumme 13 ergibt, aus.
-
 
 ##### Datenquellen
 (1) Geoportal Berlin, "ALKIS Berlin Bezirke"
@@ -73,6 +63,16 @@ Geben Sie für jedes Kriterium an, welcher frei verfügbarer Datensatz für die 
 (5) Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen und Geoportal Berlin, "Monitoring Soziale Stadtentwicklung (MSS) 2025"
 
 (6) Geoportal Berlin, "Postleitzahlen" // Quersumme über Feldrechner errechnet
+
+#### Reflexion
+
+## Projekt C (Geländedaten & Standortanalyse)
+### EP. 03 | UE 5 | Standortanalyse
+#### Arbeitsaufgabe
+Entwickeln Sie auf Grundlage frei verfügbarer Geodaten eine Fragestellung für eine Standortanalyse innerhalb Berlins, und entwickeln Sie zumindest 5 Standortkriterien. 
+Geben Sie für jedes Kriterium an, welcher frei verfügbarer Datensatz für die Berechnung verwendet werden kann (Name der Quelle und des Datensatzes):
+
+
 
 #### Ergebnis
 #### Reflexion
