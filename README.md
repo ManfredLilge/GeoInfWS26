@@ -53,6 +53,8 @@ Geben Sie für jedes Kriterium an, welcher frei verfügbarer Datensatz für die 
 Ergänzen Sie bitte die von Ihnen in Arbeitsaufgabe 5 entwickelte Standortanalyse um das Kriterium der Hangneigung und erstellen Sie eine entsprechend aktualisierte Karte zum Ergebnis.
 
 #### Ergebnis
+[Übung 06 - Manfred Lilge.pdf](https://github.com/user-attachments/files/36218479/Ubung.06.-.Manfred.Lilge.pdf)
+
 #### Reflexion
 
 ## Projekt D (Fernerkundung)
