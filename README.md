@@ -1,5 +1,5 @@
 # Einführung in die Geoinformationssysteme | WS 26/27
-WEregbnisse und Reflexion der Methoden
+Ergebnisse und Reflexion der Methoden
 
 ## Projekt A (Datenklassifikation & Kartenlayout)
 
@@ -10,6 +10,24 @@ WEregbnisse und Reflexion der Methoden
 <img width="3507" height="2480" alt="Uebung02" src="https://github.com/user-attachments/assets/fe0cfe62-d028-422c-9b36-50d79eb80085" />
 
 ## Projekt B (Georeferenzierung & Digitalisierung)
+
+### EP. 02 | UE 3 | Georeferenzieren & Digitalisieren
+#### Arbeitsaufgabe
+Bestimmen Sie bitte die Größe Berlins anno 1833 innerhalb der eingezeichneten Stadtmauer. Geben Sie das erstellte vollständige Shapefile  (als .zip-Datei) mit einer Spalte innerhalb der Attributtabelle ab, aus der die Größe abgelesen werden kann.
+
+#### Ergebnis
+
+#### Reflexion
+
+### EP. 02 | UE 4 | Georeferenzieren & Digitalisieren
+#### Arbeitsaufgabe
+Erstellen Sie ein zumindest 6-teiliges "Datenbankschema" für die Objektkategorie "Kirche". Digitalisieren Sie mind 5 Kirchen entsprechend diesem Schema als Punktgeometrien und geben Sie das dabei erzeugt Shapefile wieder in einer .zip-Datei ab. Eine hochaufgelöste Version des originalen Stadtplans findet sich hier.
+
+#### Ergebnis
+
+#### Reflexion
+
+
 
 ## Projekt C (Geländedaten & Standortanalyse)
 
