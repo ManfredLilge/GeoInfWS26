@@ -45,6 +45,37 @@ Erstellen Sie ein zumindest 6-teiliges "Datenbankschema" für die Objektkategori
 Entwickeln Sie auf Grundlage frei verfügbarer Geodaten eine Fragestellung für eine Standortanalyse innerhalb Berlins, und entwickeln Sie zumindest 5 Standortkriterien. 
 Geben Sie für jedes Kriterium an, welcher frei verfügbarer Datensatz für die Berechnung verwendet werden kann (Name der Quelle und des Datensatzes).
 
+Aufgabenstellung
+----------------
+(1) Ein Investor sucht ein potenzielles Baugrundstück von min 2ha Größe in Berlin zur Errichtung mehrerer Doppelhäuser.
+
+(2) Grundsätzlich bieten sich diese Flächentypen an:
+	- nicht durchgängig städtische Prägung (Hoffnung auf Baulücken)
+	- nicht bewässertes Ackerland & Wiesen und Weiden (unbebautes Land)
+
+(3) Um Verkehrslärm zu vermeiden soll der Abstand zu Bundesfernstraßen (Autobahnen und Bundestraßen) mindestens 500m betragen. Bahnlärm wird nicht als störend empfunden und kein Abstand eingehalten.
+
+(4) Die Anbindung an den öffentlichen Nahverkehr ist wichtig. Die nächstgelegende S- oder U-Bahnstation soll in 500m (Luftlinie) liegen.
+
+(5) Um Gentrifizierungs-Konflikte zu vermeiden und den eher hohen Kaufpreis zu rechtfertigen soll der Sozialstatusindex mittel oder hoch sein.
+
+(6) Der Investor ist ein wenig abergläubig und schließt Baufelder in PLZ-Bereichen, deren Quersumme 13 ergibt, aus.
+
+
+Datenquellen
+------------
+(1) Geoportal Berlin, "ALKIS Berlin Bezirke"
+
+(2) Corine Landcover, Code_18 = 112, 211, 231
+
+(3) OSM, "berlin-latest-free.shp", fclass = motorway, motorway_link, primary, primary_link
+
+(4) OSM, "berlin-latest-free.shp", fclass = railway_station (U-Bahnstation), railway_halt (S-Bahnstation)
+
+(5) Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen und Geoportal Berlin, "Monitoring Soziale Stadtentwicklung (MSS) 2025"
+
+(6) Geoportal Berlin, "Postleitzahlen" // Quersumme über Feldrechner errechnet
+
 #### Ergebnis
 #### Reflexion
 
