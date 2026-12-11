@@ -70,7 +70,7 @@ Erstellen Sie ein zumindest 6-teiliges "Datenbankschema" für die Objektkategori
 ### EP. 03 | UE 5 | Standortanalyse
 #### Arbeitsaufgabe
 Entwickeln Sie auf Grundlage frei verfügbarer Geodaten eine Fragestellung für eine Standortanalyse innerhalb Berlins, und entwickeln Sie zumindest 5 Standortkriterien. 
-Geben Sie für jedes Kriterium an, welcher frei verfügbarer Datensatz für die Berechnung verwendet werden kann (Name der Quelle und des Datensatzes):
+Geben Sie für jedes Kriterium an, welcher frei verfügbarer Datensatz für die Berechnung verwendet werden kann (Name der Quelle und des Datensatzes).
 
 
 
@@ -86,5 +86,10 @@ Ergänzen Sie bitte die von Ihnen in Arbeitsaufgabe 5 entwickelte Standortanalys
 
 
 #### Reflexion
+Diese Karte stellt nicht nur das Endergebnis sondern auch drei ausgewählte Aspekte der Standortanalyse dar. Hierzu wurde eine große und drei kleine Karten erstellt (siehe Übung 2).
+
+Alle vier Karten sind gegenüber dem Original im QGIS verkleinert, die unteren drei Karten sehr stark. Dabei fällt auf, dass die Formatierungen der Flächen wie Stärke der Linien oder Dichte von Punktmustern durch QGIS nicht dem verkleinerten Maßstab angepasst werden. So erscheinen die Randlinien unverhältnismäßig dick. In der Karte "PLZ Quersumme 13" sind vereinzelt rote Punkte in den rot umrandeten Flächen zu sehen. Dies sind keine Flächengrenzen sondern Einzelpunkte des gewählten Füllmusters.
+
+Eine Verbesserung hier wäre eine Anpassung dieser Attribute (dünnere/keine Randlinien, Vermeidung von Punktmustern) vor der Erstellung dieser Karten.
 
 ## Projekt D (Fernerkundung)
