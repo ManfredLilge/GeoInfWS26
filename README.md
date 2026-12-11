@@ -4,10 +4,19 @@ Ergebnisse und Reflexion der Methoden
 ## Projekt A (Datenklassifikation & Kartenlayout)
 
 ### EP. 01 | UE 1 | Einführung in QGIS
+#### Arbeitsaufgabe
+Reproduktion der ...
+#### Ergebnis
 <img width="3496" height="2480" alt="Übung1" src="https://github.com/user-attachments/assets/a24d8dd4-6bc6-4f31-8fe4-8b03e51b00bb" />
+#### Reflexion
 
 ### EP. 01 | UE 2 | Datenklassifikation
+#### Arbeitsaufgabe
+"Reproduzieren" Sie bitte anhand der Daten und entsprechend der unten angeführten Videotutorials die gegebene Karte. Ergänzen Sie außerdem jeweils einen graphischen und einen numerischen Maßstab. Verwenden Sie eine andere Farbrampe.
+
+#### Ergebnis
 <img width="3507" height="2480" alt="Uebung02" src="https://github.com/user-attachments/assets/fe0cfe62-d028-422c-9b36-50d79eb80085" />
+#### Reflexion
 
 ## Projekt B (Georeferenzierung & Digitalisierung)
 
@@ -27,8 +36,20 @@ Erstellen Sie ein zumindest 6-teiliges "Datenbankschema" für die Objektkategori
 
 #### Reflexion
 
-
-
 ## Projekt C (Geländedaten & Standortanalyse)
+### EP. 03 | UE 5 | Standortanalyse
+#### Arbeitsaufgabe
+Entwickeln Sie auf Grundlage frei verfügbarer Geodaten eine Fragestellung für eine Standortanalyse innerhalb Berlins, und entwickeln Sie zumindest 5 Standortkriterien. 
+Geben Sie für jedes Kriterium an, welcher frei verfügbarer Datensatz für die Berechnung verwendet werden kann (Name der Quelle und des Datensatzes).
+
+#### Ergebnis
+#### Reflexion
+
+### EP. 04 | UE 6 | Standortanalyse & DGM
+#### Arbeitsaufgabe
+Ergänzen Sie bitte die von Ihnen in Arbeitsaufgabe 5 entwickelte Standortanalyse um das Kriterium der Hangneigung und erstellen Sie eine entsprechend aktualisierte Karte zum Ergebnis.
+
+#### Ergebnis
+#### Reflexion
 
 ## Projekt D (Fernerkundung)
