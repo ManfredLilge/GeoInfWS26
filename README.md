@@ -29,16 +29,16 @@ Eine Verbesserung der erreichten Lösung wäre es den Maßstab (numerisch und gr
 
 ### EP. 02 | UE 3 | Georeferenzieren & Digitalisieren
 #### Arbeitsaufgabe
-Bestimmen Sie bitte die Größe Berlins anno 1833 innerhalb der eingezeichneten Stadtmauer. Geben Sie das erstellte vollständige Shapefile  (als .zip-Datei) mit einer Spalte innerhalb der Attributtabelle ab, aus der die Größe abgelesen werden kann.
+Bestimmen Sie bitte die Größe Berlins anno 1833 innerhalb der eingezeichneten Stadtmauer. Geben Sie das erstellte vollständige Shapefile (als .zip-Datei) mit einer Spalte innerhalb der Attributtabelle ab, aus der die Größe abgelesen werden kann.
 
 #### Ergebnis
 <img width="861" height="756" alt="image" src="https://github.com/user-attachments/assets/82d54218-98e3-4b21-bd1a-fe2a06fab2de" />
 <img width="806" height="150" alt="image" src="https://github.com/user-attachments/assets/ce7fe273-a677-45e3-a1ee-0dac11e345a6" />
 
-
-
-
 #### Reflexion
+Die Lösung dieser Aufgabe hat sehr viel Spaß gemacht! Hat man einmal in QGIS die richtigen Tools gefunden, um das Stadtgebiet zu georeferenzieren, sind die weiteren Arbeitsschritte naheliegend. Dabei setzt man sich mit der historischen Topologie auseinander. Die größte Herausforderung war nur noch die "richtigen" Punkte zu identifizieren oder zumindest möglichst nahe dranzusetzen, um den Fehler niedrig zu halten.
+
+Die eigentliche Berechnung des markierten Stadtgebietes in m2 mit Hilfe eines neuen Feldes, das im Feldkalkulator definiert wird, ist eine Standardfunktion in QGIS. Die Umrechnung nach km2 war nicht gefordert und diente nur der Übung. 
 
 ### EP. 02 | UE 4 | Georeferenzieren & Digitalisieren
 #### Arbeitsaufgabe
@@ -48,8 +48,10 @@ Erstellen Sie ein zumindest 6-teiliges "Datenbankschema" für die Objektkategori
 <img width="1257" height="950" alt="image" src="https://github.com/user-attachments/assets/57e414cf-6b7e-4458-a5ba-7c6cf9ecaf73" />
 <img width="743" height="182" alt="image" src="https://github.com/user-attachments/assets/f1a2157f-d0c3-466d-bd15-edbfe50029c5" />
 
-
 #### Reflexion
+Diese Aufgabe war überraschend aufwändig. Das Markieren von fünf Kirchen war einfach. Jedoch sechs Attribute zu finden, die für jede der fünf Kirchen mit verfügbaren Daten zu füllen sind, stellte sich als nicht so einfach heraus. Selbst für die gleiche Kirche hielten unterschiedlichee Datenquellen voneinander abweichende Information bereit.
+
+Erst spät habe ich bemerkt, dass das erste Attribut, Name, mit zu wenig Zeichen definiert worden ist. Die vorgesehenen 20 zeichen reichen nicht aus, den kompletten Namen der St.-Hedwigs-Kathedrale aufzunehmen. Bei der Populierung dieser Daten hat QGIS allerdings auch keinen Hinweis hierzu gegeben.
 
 ## Projekt C (Geländedaten & Standortanalyse)
 ### EP. 03 | UE 5 | Standortanalyse
