@@ -15,11 +15,13 @@ Reproduktion der Karte zum Monitoring der Sozialen Stadtentwicklung in den Berli
 
 ### EP. 01 | UE 2 | Datenklassifikation
 #### Arbeitsaufgabe
-"Reproduzieren" Sie bitte anhand der Daten und entsprechend der  Videotutorials die vorgegebene Karte. Ergänzen Sie außerdem jeweils einen graphischen und einen numerischen Maßstab. Verwenden Sie eine andere Farbrampe.
+"Reproduzieren" Sie bitte anhand der Daten und entsprechend der Videotutorials die vorgegebene Karte. Ergänzen Sie außerdem jeweils einen graphischen und einen numerischen Maßstab. Verwenden Sie eine andere Farbrampe.
 
 #### Ergebnis
 <img width="3507" height="2480" alt="Uebung02" src="https://github.com/user-attachments/assets/fe0cfe62-d028-422c-9b36-50d79eb80085" />
+
 #### Reflexion
+Tatsächlich besteht die Lösung dieser Aufgabe aus vier einzelne Karten, die in der Kategorisierung variieren. Dadurch war es unabdingbar die Layer einer kopierten Karte vor Änderungen zu schützen. Ohne dies wird in QGIS bei der Neukategorisierung auch die bereits übertragenen Karten ungewünscht aktualisiert. Der Autor hat mehrere Anläufe benötigt, um dies vollständig zu vertehen und umzusetzen.
 
 ## Projekt B (Georeferenzierung & Digitalisierung)
 
