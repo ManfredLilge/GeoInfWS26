@@ -24,9 +24,9 @@ Für die LORs ohne Daten wurde eine spezielle Füllung verwendet Ansonsten wäre
 <img width="3507" height="2480" alt="Uebung02" src="https://github.com/user-attachments/assets/fe0cfe62-d028-422c-9b36-50d79eb80085" />
 
 #### Reflexion
-Tatsächlich besteht die Lösung dieser Aufgabe aus vier einzelne Karten, die in der Kategorisierung variieren. Dadurch war es unabdingbar die Layer einer kopierten Karte vor Änderungen zu schützen. Ohne dies wird in QGIS bei der Neukategorisierung auch die bereits übertragenen Karten ungewünscht aktualisiert. Ich habe mehrere Anläufe benötigt, um dies vollständig zu verstehen und umzusetzen.
+Tatsächlich besteht die Lösung dieser Aufgabe aus vier einzelne Karten, die in der Kategorisierung variieren. Dadurch war es unabdingbar die Layer einer kopierten Karte vor Änderungen zu schützen. Ohne dies wird in QGIS bei einer veränderten Kategorisierung eines weiteren Layers auch die bereits übertragenen Karten ungewünscht aktualisiert. Ich habe mehrere Anläufe benötigt, um dies vollständig zu verstehen und umzusetzen.
 
-Eine Verbesserung der erreichten Lösung wäre es den Maßstab (numerisch und graphisch) nur einmal auf der Karte zu platzieren, da er für alle vier Segmente identisch ist.
+Eine Verbesserung der erreichten Lösung wäre es den Maßstab (numerisch und graphisch) nur einmal zu platzieren, da er für alle vier Karten identisch ist.
 
 ## Projekt B (Georeferenzierung & Digitalisierung)
 
@@ -39,7 +39,7 @@ Bestimmen Sie bitte die Größe Berlins anno 1833 innerhalb der eingezeichneten 
 <img width="806" height="150" alt="image" src="https://github.com/user-attachments/assets/ce7fe273-a677-45e3-a1ee-0dac11e345a6" />
 
 #### Reflexion
-Die Lösung dieser Aufgabe hat sehr viel Spaß gemacht! Hat man einmal in QGIS die richtigen Tools gefunden, um das Stadtgebiet zu georeferenzieren, sind die weiteren Arbeitsschritte naheliegend. Dabei setzt man sich mit der historischen Topologie auseinander. Die größte Herausforderung war nur noch die "richtigen" Punkte zu identifizieren oder zumindest möglichst nahe dranzusetzen, um den Fehler niedrig zu halten.
+Die Lösung dieser Aufgabe hat sehr viel Spaß gemacht! Hat man einmal in QGIS die richtigen Tools gefunden, um das Stadtgebiet zu georeferenzieren, sind die weiteren Arbeitsschritte naheliegend. Dabei setzt man sich automatisch mit der historischen Topologie auseinander. Die größte Herausforderung war, die "richtigen" Punkte zu identifizieren oder zumindest möglichst nahe dranzusetzen, um den Fehler niedrig zu halten.
 
 Die eigentliche Berechnung des markierten Stadtgebietes in m2 mit Hilfe eines neuen Feldes, das im Feldkalkulator definiert wird, ist eine Standardfunktion in QGIS. Die Umrechnung nach km2 war nicht gefordert und diente nur der Übung. 
 
@@ -52,7 +52,7 @@ Erstellen Sie ein zumindest 6-teiliges "Datenbankschema" für die Objektkategori
 <img width="743" height="182" alt="image" src="https://github.com/user-attachments/assets/f1a2157f-d0c3-466d-bd15-edbfe50029c5" />
 
 #### Reflexion
-Diese Aufgabe war überraschend aufwändig. Das Markieren von fünf Kirchen war einfach. Jedoch sechs Attribute zu finden, die für jede der fünf Kirchen mit verfügbaren Daten zu füllen sind, stellte sich als nicht so einfach heraus. Selbst für die gleiche Kirche hielten unterschiedlichee Datenquellen voneinander abweichende Information bereit.
+Diese Aufgabe war überraschend aufwändig. Das Markieren von fünf Kirchen war einfach. Jedoch sechs Attribute zu finden, die für jede der fünf Kirchen mit korrekten Daten zu füllen sind, stellte sich als nicht so einfach heraus. Selbst für die gleiche Kirche hielten unterschiedlichee Datenquellen voneinander abweichende Information bereit. Es bedurfte mehrerer Anläufe, bis eine passende Menge von Attributen gefunden war.
 
 Erst spät habe ich bemerkt, dass das erste Attribut, Name, mit zu wenig Zeichen definiert worden ist. Die vorgesehenen 20 zeichen reichen nicht aus, den kompletten Namen der St.-Hedwigs-Kathedrale aufzunehmen. Bei der Populierung dieser Daten hat QGIS allerdings auch keinen Hinweis hierzu gegeben.
 
@@ -95,11 +95,11 @@ Geben Sie für jedes Kriterium an, welcher frei verfügbarer Datensatz für die 
 (6) Geoportal Berlin, "Postleitzahlen" // Quersumme über Feldrechner errechnet
 
 #### Reflexion
-Eine Standortanalyse ist sehr itneressantes Thema. Es war sehr erhellend, ein Gefühl für die Vielzahl an existiernden Datenquellen zu bekommen. Man kann sich darin verlieren! 
+Eine Standortanalyse ist sehr interessantes Praxisthema. Es war sehr erhellend, ein Gefühl für die Vielzahl an existiernden Datenquellen zu bekommen. Man kann sich darin verlieren! 
 
-Die selbstgewählten Kriterien hätte ich vielleicht noch interessanter gestalten können. Jedoch erhält man das Ergebnis der Analyse erst am Ende und ist dann aufgrund der Vielzahl von Zwischenschritten nicht motiviert, mit neuen Kriterien wieder neu anzufangen. Meine größte Erkenntnis ist, dass man den letzen Schritt, der zuvor zuammengehörigen Shapes in einzelne Shapes zu separieren, nicht vergessen sollte. Glücklicherweise ist dies der letzte Schritt und über Selektion der Shapes kann dies schnell identifiziert werden.
+Die selbstgewählten Kriterien hätte ich vielleicht noch interessanter wählen können. Jedoch erhält man das Ergebnis einer Analyse erst am Ende und ist dann aufgrund der Vielzahl von Zwischenschritten nicht motiviert, mit neuen Kriterien wieder neu anzufangen. Meine größte Erkenntnis ist, dass man den letzen Schritt, der zuvor zuammengehörigen Features in einzelne Feature zu separieren ("Multipart to Singleparts"), nicht vergessen sollte. Glücklicherweise ist dies der letzte Schritt und über Selektion der Fetures kann dies schnell identifiziert werden.
 
-Ein weiterführender Gedanke zur Standortanalyse ist, ob solche Aufgaben nicht bereits durch KI komplett umsetzbar ist: Identifikation von passenden Datenquellen anhand der vorgegeben Kriterien als auch Durchführung der einzelnen Operationen scheint mir keine Herausforderung zu sein. Möglicherweise ein interessantes Thema für eine Abschlußarbeit?
+Ein weiterführender Gedanke zur Standortanalyse ist, ob solche Aufgaben nicht bereits durch KI komplett umsetzbar sind: Identifikation von passenden Datenquellen anhand der vorgegeben Kriterien als auch Durchführung der einzelnen Operationen scheint mir keine Herausforderung mehr zu sein. Möglicherweise ein interessantes Thema für eine Abschlussarbeit?
 
 ### EP. 04 | UE 6 | Standortanalyse & DGM
 #### Arbeitsaufgabe
