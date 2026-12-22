@@ -13,7 +13,7 @@ Reproduktion der Karte zum Monitoring der Sozialen Stadtentwicklung in den Berli
 #### Reflexion
 Eine Karte mit einer klassischen Ampel-Farbgebung in der Klassifizierung. Dies ist kritisch zu betrachten, weil dies eine Wertung suggeriert (grün = gut, rot = schlecht). Hier kann stattdessen mit einer Farbe in unterschiedlichen Sättigungen gearbeitet werden.
 
-Für die LORs ohne Daten wurde eine spezielle Füllung verwendet Ansnsten wären diese mit der Hintergrundfarbe der Karte gefüllt worden. Die Aussage dieser Felder ist somit auch durch die Legende deutlich geworden. 
+Für die LORs ohne Daten wurde eine spezielle Füllung verwendet Ansonsten wären diese mit der Hintergrundfarbe der Karte gefüllt worden. Die Aussage dieser Felder ist damit und durch die Legende deutlich geworden. 
 
 
 ### EP. 01 | UE 2 | Datenklassifikation
