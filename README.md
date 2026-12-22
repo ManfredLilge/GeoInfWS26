@@ -21,7 +21,7 @@ Reproduktion der Karte zum Monitoring der Sozialen Stadtentwicklung in den Berli
 <img width="3507" height="2480" alt="Uebung02" src="https://github.com/user-attachments/assets/fe0cfe62-d028-422c-9b36-50d79eb80085" />
 
 #### Reflexion
-Tatsächlich besteht die Lösung dieser Aufgabe aus vier einzelne Karten, die in der Kategorisierung variieren. Dadurch war es unabdingbar die Layer einer kopierten Karte vor Änderungen zu schützen. Ohne dies wird in QGIS bei der Neukategorisierung auch die bereits übertragenen Karten ungewünscht aktualisiert. Der Autor hat mehrere Anläufe benötigt, um dies vollständig zu verstehen und umzusetzen.
+Tatsächlich besteht die Lösung dieser Aufgabe aus vier einzelne Karten, die in der Kategorisierung variieren. Dadurch war es unabdingbar die Layer einer kopierten Karte vor Änderungen zu schützen. Ohne dies wird in QGIS bei der Neukategorisierung auch die bereits übertragenen Karten ungewünscht aktualisiert. Ich habe mehrere Anläufe benötigt, um dies vollständig zu verstehen und umzusetzen.
 
 Eine Verbesserung der erreichten Lösung wäre es den Maßstab (numerisch und graphisch) nur einmal auf der Karte zu platzieren, da er für alle vier Segmente identisch ist.
 
@@ -92,6 +92,11 @@ Geben Sie für jedes Kriterium an, welcher frei verfügbarer Datensatz für die 
 (6) Geoportal Berlin, "Postleitzahlen" // Quersumme über Feldrechner errechnet
 
 #### Reflexion
+Eine Standortanalyse ist sehr ineressanter Bereich. Es ist sehr erhellend ein Gefühl für die Vielzahl an existiernden Datenquellen zu bekommen. Man kann sich darin verlieren! 
+
+Die selbstgewählten Kriterien hätte ich vielleicht noch interessanter gestalten können. Jedoch erhält man das Ergebnis der Analyse erst am Ende und ist dann aufgrund der Vielzahl von Zwischenschritten nicht motiviert, mit neuen Kriterien wieder neu anzufangen. Meine größte Erkenntnis ist, dass man den letzen Schritt, der zuvor zuammengehörigen Shapes in einzelne Shapes zu separieren, nicht vergessen sollte. Glücklicherweise ist dies der letzte Schritt und über Selektion der Shapes kann dies schnell identifiziert werden.
+
+Ein weiterführender Gedanke zur Standortanalyse ist, ob solche Aufgaben nicht bereits durch KI komplett umsetzbar ist: Identifikation von passenden Datenquellen anhand der vorgegeben Kriterien als auch Durchführung der einzelnen Operationen scheint mir keine Herausforderung zu sein. Möglicherweise ein interessantes Thema für eine Abschlußarbeit?
 
 ### EP. 04 | UE 6 | Standortanalyse & DGM
 #### Arbeitsaufgabe
