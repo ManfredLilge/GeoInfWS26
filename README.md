@@ -11,6 +11,9 @@ Reproduktion der Karte zum Monitoring der Sozialen Stadtentwicklung in den Berli
 <img width="3496" height="2480" alt="Übung1" src="https://github.com/user-attachments/assets/a24d8dd4-6bc6-4f31-8fe4-8b03e51b00bb" />
 
 #### Reflexion
+Eine Karte mit einer klassischen Ampel-Farbgebung in der Klassifizierung. Dies ist kritisch zu betrachten, weil dies eine Wertung suggeriert (grün = gut, rot = schlecht). Hier kann stattdessen mit einer Farbe in unterschiedlichen Sättigungen gearbeitet werden.
+
+Für die LORs ohne Daten wurde eine spezielle Füllung verwendet Ansnsten wären diese mit der Hintergrundfarbe der Karte gefüllt worden. Die Aussage dieser Felder ist somit auch durch die Legende deutlich geworden. 
 
 
 ### EP. 01 | UE 2 | Datenklassifikation
@@ -92,7 +95,7 @@ Geben Sie für jedes Kriterium an, welcher frei verfügbarer Datensatz für die 
 (6) Geoportal Berlin, "Postleitzahlen" // Quersumme über Feldrechner errechnet
 
 #### Reflexion
-Eine Standortanalyse ist sehr ineressanter Bereich. Es ist sehr erhellend ein Gefühl für die Vielzahl an existiernden Datenquellen zu bekommen. Man kann sich darin verlieren! 
+Eine Standortanalyse ist sehr itneressantes Thema. Es war sehr erhellend, ein Gefühl für die Vielzahl an existiernden Datenquellen zu bekommen. Man kann sich darin verlieren! 
 
 Die selbstgewählten Kriterien hätte ich vielleicht noch interessanter gestalten können. Jedoch erhält man das Ergebnis der Analyse erst am Ende und ist dann aufgrund der Vielzahl von Zwischenschritten nicht motiviert, mit neuen Kriterien wieder neu anzufangen. Meine größte Erkenntnis ist, dass man den letzen Schritt, der zuvor zuammengehörigen Shapes in einzelne Shapes zu separieren, nicht vergessen sollte. Glücklicherweise ist dies der letzte Schritt und über Selektion der Shapes kann dies schnell identifiziert werden.
 
@@ -107,7 +110,7 @@ Ergänzen Sie bitte die von Ihnen in Arbeitsaufgabe 5 entwickelte Standortanalys
 
 
 #### Reflexion
-Diese Karte stellt nicht nur das Endergebnis sondern auch drei ausgewählte Aspekte der Standortanalyse dar. Hierzu wurde eine große und drei kleine Karten erstellt (siehe Übung 2).
+Diese Karte stellt nicht nur das Endergebnis sondern auch drei ausgewählte Aspekte der Standortanalyse dar. Hierzu wurde eine große und drei kleine Karten erstellt (siehe Übung 2). Somit ist der angegebene numerische Maßstab nur für die Große Karte gültig. Dies schien mir offensichtlich, so dass ich die kleineren Maßstäbe für die anderen drei Karten nicht angegeben habe.
 
 Alle vier Karten sind gegenüber dem Original im QGIS verkleinert, die unteren drei Karten sehr stark. Dabei fällt auf, dass die Formatierungen der Flächen wie Stärke der Linien oder Dichte von Punktmustern durch QGIS nicht dem verkleinerten Maßstab angepasst werden. So erscheinen die Randlinien unverhältnismäßig dick. In der Karte "PLZ Quersumme 13" sind vereinzelt rote Punkte in den rot umrandeten Flächen zu sehen. Dies sind keine Flächengrenzen sondern Einzelpunkte des gewählten Füllmusters.
 
